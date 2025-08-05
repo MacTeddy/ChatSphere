@@ -262,7 +262,8 @@ const ContactSection = () => {
                   <Button
                     type="submit"
                     disabled={contactMutation.isPending}
-                    className="w-full bg-accent hover:bg-accent/80 text-accent-foreground transition-all duration-300 transform hover:scale-105"
+                    size="sm"
+                    className="bg-accent hover:bg-accent/80 text-accent-foreground transition-all duration-300 transform hover:scale-105"
                   >
                     {contactMutation.isPending ? (
                       "Sending..."
